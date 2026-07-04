@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Election Commission - Aadhaar Verification</title>
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+
+</head>
+
+<body>
+
+<div class="container">
+
+    <div class="header">
+
+        <h1>🗳️ Election Commission of India</h1>
+
+        <p>Admin Aadhaar Verification Portal</p>
+
+    </div>
+
+    <div class="form-box">
+
+        <h2>Verify Voter Identity</h2>
+
+        <input
+            type="text"
+            id="aadhaar"
+            maxlength="12"
+            placeholder="Enter 12-digit Aadhaar Number">
+
+        <button onclick="submitVote()">
+
+            Verify Voter
+
+        </button>
+
+        <p id="result"></p>
+
+    </div>
+
+</div>
+
+<script src="{{ url_for('static', filename='js/script.js') }}"></script>
+
+</body>
+
+</html>
